@@ -229,7 +229,7 @@ input (128, 251) log-mel
 ### Members
 - **Elsayed Elmandoh**
 - **Khaled Ashoush**
-- **Salma Essam**
+- **Salma Essam** - AI Engineer, MSc AI & Data Science at Queen's University - [LinkedIn](https://www.linkedin.com/in/salma-essam-atya/)
 
 ### Code responsibilities (notebooks)
 
