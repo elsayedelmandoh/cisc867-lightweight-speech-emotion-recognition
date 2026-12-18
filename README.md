@@ -41,6 +41,8 @@ CISC-867 deep learning course project. Speech emotion recognition (SER) on RAVDE
 - **Augmentation**: optional SpecAugment (time and frequency masking) for CNN training.
 
 
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/ravdess-speech-emotion-1d-cnn-vs-svm - the MFCC + SVM baseline and the 1D CNN retrained on RAVDESS with the same speaker-disjoint split, run on Kaggle.
+
 ## Project structure
 
 ```
