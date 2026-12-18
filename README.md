@@ -1,5 +1,8 @@
 # Lightweight Speech Emotion Recognition on Open Datasets
 
+> **Model on Hugging Face:** [elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets](https://huggingface.co/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets) - the trained 1D CNN checkpoint with the MFCC scaler, a model card with the validation and test numbers, and a standalone inference script.
+
+
 <figure align="center">
   <img src="docs/02-results/figures/fig05-cnn1d_training_curves.png" alt="CNN training curves" width="80%">
   <figcaption>CNN training/validation accuracy and loss over 80 epochs. Early stopping triggered at epoch 67</figcaption>
