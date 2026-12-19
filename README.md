@@ -271,7 +271,7 @@ input (128, 251) log-mel
 - Presentation script is written collaboratively, Salma builds the slides from the agreed script
 
 # Future Work
-**[https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets/tree/main/notebooks/09-additional-results](https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets/tree/main/notebooks/09-additional-results)**
+**[https://github.com/elsayedelmandoh/cisc867-lightweight-speech-emotion-recognition/tree/main/notebooks/09-additional-results](https://github.com/elsayedelmandoh/cisc867-lightweight-speech-emotion-recognition/tree/main/notebooks/09-additional-results)**
 ## Model Categories
 
 ### 1. Classical Machine Learning
