@@ -1,5 +1,7 @@
 # Lightweight Speech Emotion Recognition on Open Datasets
 
+Weights & Biases: [ravdess-speech-emotion-1d-cnn-vs-svm](https://forge.coreweave.com/wandb/elsayedelmandoh7/ravdess-speech-emotion-1d-cnn-vs-svm) - the logged run.
+
 > **Model on Hugging Face:** [elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets](https://huggingface.co/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets) - the trained 1D CNN checkpoint with the MFCC scaler, a model card with the validation and test numbers, and a standalone inference script.
 
 
