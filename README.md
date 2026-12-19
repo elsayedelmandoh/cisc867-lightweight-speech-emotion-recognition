@@ -1,7 +1,5 @@
 # Lightweight Speech Emotion Recognition on Open Datasets
 
-Weights & Biases: [ravdess-speech-emotion-1d-cnn-vs-svm](https://forge.coreweave.com/wandb/elsayedelmandoh7/ravdess-speech-emotion-1d-cnn-vs-svm) - the logged run.
-
 > **Model on Hugging Face:** [elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets](https://huggingface.co/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets) - the trained 1D CNN checkpoint with the MFCC scaler, a model card with the validation and test numbers, and a standalone inference script.
 
 
@@ -47,6 +45,8 @@ CISC-867 deep learning course project. Speech emotion recognition (SER) on RAVDE
 
 
 Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/ravdess-speech-emotion-1d-cnn-vs-svm - the MFCC + SVM baseline and the 1D CNN retrained on RAVDESS with the same speaker-disjoint split, run on Kaggle.
+
+Weights & Biases: [ravdess-speech-emotion-1d-cnn-vs-svm](https://forge.coreweave.com/wandb/elsayedelmandoh7/ravdess-speech-emotion-1d-cnn-vs-svm) - the logged run.
 
 ## Project structure
 
