@@ -412,7 +412,7 @@ this project was a joint effort by elsayed elmandoh, khaled ashoush, and salma e
 
 **Code reviews and pull requests.** All members reviewed each other's pull requests and participated in design discussions throughout the project.
 
-**Project repository.** The full source code, notebooks, and trained models are available at: `https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets`
+**Project repository.** The full source code, notebooks, and trained models are available at: `https://github.com/elsayedelmandoh/cisc867-lightweight-speech-emotion-recognition`
 
 ---
 
